@@ -8,10 +8,17 @@ jobs:
         run: git clone "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" .
       - name: Toolchain από rust-toolchain.toml
         run: rustup show
+      - uses: actions/setup-node@v7
+        with: { node-version: 22 }
       - run: bash gates/hygiene.sh
       - run: cargo fmt --all -- --check
       - run: cargo clippy --workspace --all-targets -- -D warnings
       - run: cargo test --workspace --locked
+      - run: bash gates/lock-drift.sh
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: node gates/smoke.mjs
       - name: Secrets σε ΟΛΟ το ιστορικό
         uses: gitleaks/gitleaks-action@v3
         env:

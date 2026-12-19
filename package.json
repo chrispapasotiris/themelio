@@ -1,0 +1,16 @@
+{
+  "name": "themelio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "files": ["js", "vendor"],
+  "scripts": {
+    "test": "node --test --test-concurrency=1 rig/tests/crypto.test.mjs rig/tests/pq.test.mjs rig/tests/store.test.mjs rig/tests/updatedigest.test.mjs",
+    "lint": "eslint js rig gates",
+    "build": "bash gates/build-wasm.sh",
+    "gates": "bash gates/all.sh"
+  },
+  "engines": { "node": ">=22" },
+  "devDependencies": { "eslint": "^10.0.0" }
+}
