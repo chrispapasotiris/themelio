@@ -1,0 +1,3 @@
+[workspace]
+members = ["rust/themelio-core"]
+resolver = "2"
