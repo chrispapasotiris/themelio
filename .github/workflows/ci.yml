@@ -19,6 +19,13 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: node gates/smoke.mjs
+      - name: RustSec
+        run: |
+          cargo install cargo-audit --locked
+          bash gates/audit.sh
+      - run: node gates/licenses.mjs
+      - run: node gates/sbom.mjs
+      - run: bash gates/history-scan.sh
       - name: Secrets σε ΟΛΟ το ιστορικό
         uses: gitleaks/gitleaks-action@v3
         env:

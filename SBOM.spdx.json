@@ -1,0 +1,1129 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "name": "themelio",
+  "documentNamespace": "https://github.com/chrispapasotiris/themelio/sbom",
+  "creationInfo": {
+    "creators": [
+      "Tool: themelio-gates"
+    ]
+  },
+  "packages": [
+    {
+      "name": "aead",
+      "versionInfo": "0.5.2",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/aead@0.5.2"
+        }
+      ]
+    },
+    {
+      "name": "aes-gcm",
+      "versionInfo": "0.10.3",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/aes-gcm@0.10.3"
+        }
+      ]
+    },
+    {
+      "name": "aes",
+      "versionInfo": "0.8.4",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/aes@0.8.4"
+        }
+      ]
+    },
+    {
+      "name": "argon2",
+      "versionInfo": "0.5.3",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/argon2@0.5.3"
+        }
+      ]
+    },
+    {
+      "name": "autocfg",
+      "versionInfo": "1.5.1",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/autocfg@1.5.1"
+        }
+      ]
+    },
+    {
+      "name": "base64",
+      "versionInfo": "0.22.1",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/base64@0.22.1"
+        }
+      ]
+    },
+    {
+      "name": "base64ct",
+      "versionInfo": "1.8.3",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/base64ct@1.8.3"
+        }
+      ]
+    },
+    {
+      "name": "blake2",
+      "versionInfo": "0.10.6",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/blake2@0.10.6"
+        }
+      ]
+    },
+    {
+      "name": "block-buffer",
+      "versionInfo": "0.10.4",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/block-buffer@0.10.4"
+        }
+      ]
+    },
+    {
+      "name": "bumpalo",
+      "versionInfo": "3.20.4",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/bumpalo@3.20.4"
+        }
+      ]
+    },
+    {
+      "name": "cfg-if",
+      "versionInfo": "1.0.5",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/cfg-if@1.0.5"
+        }
+      ]
+    },
+    {
+      "name": "cipher",
+      "versionInfo": "0.4.4",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/cipher@0.4.4"
+        }
+      ]
+    },
+    {
+      "name": "cmov",
+      "versionInfo": "0.5.4",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/cmov@0.5.4"
+        }
+      ]
+    },
+    {
+      "name": "const-oid",
+      "versionInfo": "0.10.3",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/const-oid@0.10.3"
+        }
+      ]
+    },
+    {
+      "name": "cpufeatures",
+      "versionInfo": "0.2.17",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/cpufeatures@0.2.17"
+        }
+      ]
+    },
+    {
+      "name": "cpufeatures",
+      "versionInfo": "0.3.2",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/cpufeatures@0.3.2"
+        }
+      ]
+    },
+    {
+      "name": "crypto-common",
+      "versionInfo": "0.1.7",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/crypto-common@0.1.7"
+        }
+      ]
+    },
+    {
+      "name": "crypto-common",
+      "versionInfo": "0.2.2",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/crypto-common@0.2.2"
+        }
+      ]
+    },
+    {
+      "name": "ctr",
+      "versionInfo": "0.9.2",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/ctr@0.9.2"
+        }
+      ]
+    },
+    {
+      "name": "ctutils",
+      "versionInfo": "0.4.9",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/ctutils@0.4.9"
+        }
+      ]
+    },
+    {
+      "name": "curve25519-dalek-derive",
+      "versionInfo": "0.1.1",
+      "licenseConcluded": "MIT/Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/curve25519-dalek-derive@0.1.1"
+        }
+      ]
+    },
+    {
+      "name": "curve25519-dalek",
+      "versionInfo": "4.1.3",
+      "licenseConcluded": "BSD-3-Clause",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/curve25519-dalek@4.1.3"
+        }
+      ]
+    },
+    {
+      "name": "der",
+      "versionInfo": "0.8.3",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/der@0.8.3"
+        }
+      ]
+    },
+    {
+      "name": "digest",
+      "versionInfo": "0.10.7",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/digest@0.10.7"
+        }
+      ]
+    },
+    {
+      "name": "digest",
+      "versionInfo": "0.11.3",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/digest@0.11.3"
+        }
+      ]
+    },
+    {
+      "name": "fiat-crypto",
+      "versionInfo": "0.2.9",
+      "licenseConcluded": "MIT OR Apache-2.0 OR BSD-1-Clause",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/fiat-crypto@0.2.9"
+        }
+      ]
+    },
+    {
+      "name": "futures-core",
+      "versionInfo": "0.3.34",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/futures-core@0.3.34"
+        }
+      ]
+    },
+    {
+      "name": "futures-task",
+      "versionInfo": "0.3.34",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/futures-task@0.3.34"
+        }
+      ]
+    },
+    {
+      "name": "futures-util",
+      "versionInfo": "0.3.34",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/futures-util@0.3.34"
+        }
+      ]
+    },
+    {
+      "name": "generic-array",
+      "versionInfo": "0.14.7",
+      "licenseConcluded": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/generic-array@0.14.7"
+        }
+      ]
+    },
+    {
+      "name": "getrandom",
+      "versionInfo": "0.2.17",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/getrandom@0.2.17"
+        }
+      ]
+    },
+    {
+      "name": "getrandom",
+      "versionInfo": "0.4.4",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/getrandom@0.4.4"
+        }
+      ]
+    },
+    {
+      "name": "ghash",
+      "versionInfo": "0.5.1",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/ghash@0.5.1"
+        }
+      ]
+    },
+    {
+      "name": "hmac",
+      "versionInfo": "0.12.1",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/hmac@0.12.1"
+        }
+      ]
+    },
+    {
+      "name": "hybrid-array",
+      "versionInfo": "0.4.16",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/hybrid-array@0.4.16"
+        }
+      ]
+    },
+    {
+      "name": "inout",
+      "versionInfo": "0.1.4",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/inout@0.1.4"
+        }
+      ]
+    },
+    {
+      "name": "itoa",
+      "versionInfo": "1.0.19",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/itoa@1.0.19"
+        }
+      ]
+    },
+    {
+      "name": "js-sys",
+      "versionInfo": "0.3.107",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/js-sys@0.3.107"
+        }
+      ]
+    },
+    {
+      "name": "keccak",
+      "versionInfo": "0.2.2",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/keccak@0.2.2"
+        }
+      ]
+    },
+    {
+      "name": "kem",
+      "versionInfo": "0.3.0",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/kem@0.3.0"
+        }
+      ]
+    },
+    {
+      "name": "libc",
+      "versionInfo": "0.2.191",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/libc@0.2.191"
+        }
+      ]
+    },
+    {
+      "name": "memchr",
+      "versionInfo": "2.8.4",
+      "licenseConcluded": "Unlicense OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/memchr@2.8.4"
+        }
+      ]
+    },
+    {
+      "name": "ml-dsa",
+      "versionInfo": "0.1.3",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/ml-dsa@0.1.3"
+        }
+      ]
+    },
+    {
+      "name": "ml-kem",
+      "versionInfo": "0.3.7",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/ml-kem@0.3.7"
+        }
+      ]
+    },
+    {
+      "name": "module-lattice",
+      "versionInfo": "0.2.6",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/module-lattice@0.2.6"
+        }
+      ]
+    },
+    {
+      "name": "num-traits",
+      "versionInfo": "0.2.19",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/num-traits@0.2.19"
+        }
+      ]
+    },
+    {
+      "name": "opaque-debug",
+      "versionInfo": "0.3.1",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/opaque-debug@0.3.1"
+        }
+      ]
+    },
+    {
+      "name": "password-hash",
+      "versionInfo": "0.5.0",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/password-hash@0.5.0"
+        }
+      ]
+    },
+    {
+      "name": "pbkdf2",
+      "versionInfo": "0.12.2",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/pbkdf2@0.12.2"
+        }
+      ]
+    },
+    {
+      "name": "pin-project-lite",
+      "versionInfo": "0.2.19",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/pin-project-lite@0.2.19"
+        }
+      ]
+    },
+    {
+      "name": "pkcs8",
+      "versionInfo": "0.11.0",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/pkcs8@0.11.0"
+        }
+      ]
+    },
+    {
+      "name": "polyval",
+      "versionInfo": "0.6.2",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/polyval@0.6.2"
+        }
+      ]
+    },
+    {
+      "name": "ppv-lite86",
+      "versionInfo": "0.2.21",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/ppv-lite86@0.2.21"
+        }
+      ]
+    },
+    {
+      "name": "proc-macro2",
+      "versionInfo": "1.0.107",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/proc-macro2@1.0.107"
+        }
+      ]
+    },
+    {
+      "name": "quote",
+      "versionInfo": "1.0.47",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/quote@1.0.47"
+        }
+      ]
+    },
+    {
+      "name": "r-efi",
+      "versionInfo": "7.2.0",
+      "licenseConcluded": "MIT OR Apache-2.0 OR LGPL-2.1-or-later",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/r-efi@7.2.0"
+        }
+      ]
+    },
+    {
+      "name": "rand_chacha",
+      "versionInfo": "0.3.1",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/rand_chacha@0.3.1"
+        }
+      ]
+    },
+    {
+      "name": "rand_core",
+      "versionInfo": "0.10.1",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/rand_core@0.10.1"
+        }
+      ]
+    },
+    {
+      "name": "rand_core",
+      "versionInfo": "0.6.4",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/rand_core@0.6.4"
+        }
+      ]
+    },
+    {
+      "name": "rand",
+      "versionInfo": "0.8.8",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/rand@0.8.8"
+        }
+      ]
+    },
+    {
+      "name": "rustc_version",
+      "versionInfo": "0.4.1",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/rustc_version@0.4.1"
+        }
+      ]
+    },
+    {
+      "name": "rustversion",
+      "versionInfo": "1.0.23",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/rustversion@1.0.23"
+        }
+      ]
+    },
+    {
+      "name": "semver",
+      "versionInfo": "1.0.28",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/semver@1.0.28"
+        }
+      ]
+    },
+    {
+      "name": "serde_core",
+      "versionInfo": "1.0.230",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/serde_core@1.0.230"
+        }
+      ]
+    },
+    {
+      "name": "serde_derive",
+      "versionInfo": "1.0.230",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/serde_derive@1.0.230"
+        }
+      ]
+    },
+    {
+      "name": "serde_json",
+      "versionInfo": "1.0.157",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/serde_json@1.0.157"
+        }
+      ]
+    },
+    {
+      "name": "serde",
+      "versionInfo": "1.0.230",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/serde@1.0.230"
+        }
+      ]
+    },
+    {
+      "name": "sha2",
+      "versionInfo": "0.10.9",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/sha2@0.10.9"
+        }
+      ]
+    },
+    {
+      "name": "sha3",
+      "versionInfo": "0.12.0",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/sha3@0.12.0"
+        }
+      ]
+    },
+    {
+      "name": "shake",
+      "versionInfo": "0.1.0",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/shake@0.1.0"
+        }
+      ]
+    },
+    {
+      "name": "signature",
+      "versionInfo": "3.0.0",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/signature@3.0.0"
+        }
+      ]
+    },
+    {
+      "name": "slab",
+      "versionInfo": "0.4.12",
+      "licenseConcluded": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/slab@0.4.12"
+        }
+      ]
+    },
+    {
+      "name": "spki",
+      "versionInfo": "0.8.1",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/spki@0.8.1"
+        }
+      ]
+    },
+    {
+      "name": "sponge-cursor",
+      "versionInfo": "0.1.0",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/sponge-cursor@0.1.0"
+        }
+      ]
+    },
+    {
+      "name": "subtle",
+      "versionInfo": "2.6.1",
+      "licenseConcluded": "BSD-3-Clause",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/subtle@2.6.1"
+        }
+      ]
+    },
+    {
+      "name": "syn",
+      "versionInfo": "2.0.119",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/syn@2.0.119"
+        }
+      ]
+    },
+    {
+      "name": "syn",
+      "versionInfo": "3.0.10",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/syn@3.0.10"
+        }
+      ]
+    },
+    {
+      "name": "themelio-core",
+      "versionInfo": "0.1.0",
+      "licenseConcluded": "PolyForm-Noncommercial-1.0.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/themelio-core@0.1.0"
+        }
+      ]
+    },
+    {
+      "name": "typenum",
+      "versionInfo": "1.20.1",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/typenum@1.20.1"
+        }
+      ]
+    },
+    {
+      "name": "unicode-ident",
+      "versionInfo": "1.0.27",
+      "licenseConcluded": "(MIT OR Apache-2.0) AND Unicode-3.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/unicode-ident@1.0.27"
+        }
+      ]
+    },
+    {
+      "name": "universal-hash",
+      "versionInfo": "0.5.1",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/universal-hash@0.5.1"
+        }
+      ]
+    },
+    {
+      "name": "version_check",
+      "versionInfo": "0.9.5",
+      "licenseConcluded": "MIT/Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/version_check@0.9.5"
+        }
+      ]
+    },
+    {
+      "name": "wasi",
+      "versionInfo": "0.11.1+wasi-snapshot-preview1",
+      "licenseConcluded": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/wasi@0.11.1+wasi-snapshot-preview1"
+        }
+      ]
+    },
+    {
+      "name": "wasm-bindgen-macro-support",
+      "versionInfo": "0.2.130",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/wasm-bindgen-macro-support@0.2.130"
+        }
+      ]
+    },
+    {
+      "name": "wasm-bindgen-macro",
+      "versionInfo": "0.2.130",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/wasm-bindgen-macro@0.2.130"
+        }
+      ]
+    },
+    {
+      "name": "wasm-bindgen-shared",
+      "versionInfo": "0.2.130",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/wasm-bindgen-shared@0.2.130"
+        }
+      ]
+    },
+    {
+      "name": "wasm-bindgen",
+      "versionInfo": "0.2.130",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/wasm-bindgen@0.2.130"
+        }
+      ]
+    },
+    {
+      "name": "x25519-dalek",
+      "versionInfo": "2.0.1",
+      "licenseConcluded": "BSD-3-Clause",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/x25519-dalek@2.0.1"
+        }
+      ]
+    },
+    {
+      "name": "zerocopy-derive",
+      "versionInfo": "0.8.66",
+      "licenseConcluded": "BSD-2-Clause OR Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/zerocopy-derive@0.8.66"
+        }
+      ]
+    },
+    {
+      "name": "zerocopy",
+      "versionInfo": "0.8.66",
+      "licenseConcluded": "BSD-2-Clause OR Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/zerocopy@0.8.66"
+        }
+      ]
+    },
+    {
+      "name": "zeroize_derive",
+      "versionInfo": "1.5.0",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/zeroize_derive@1.5.0"
+        }
+      ]
+    },
+    {
+      "name": "zeroize",
+      "versionInfo": "1.9.2",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/zeroize@1.9.2"
+        }
+      ]
+    },
+    {
+      "name": "zmij",
+      "versionInfo": "1.0.23",
+      "licenseConcluded": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/zmij@1.0.23"
+        }
+      ]
+    }
+  ]
+}

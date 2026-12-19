@@ -1,0 +1,6 @@
+curve25519_dalek_backend
+unstable_avx512
+simd_backend
+target-cpu
+target-feature
+avx512

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Πύλες Ο2: υγιεινή ΠΡΩΤΗ, μετά Rust, μετά JS, μετά artifact, μετά επιθέσεις.
+# Υγιεινή ΠΡΩΤΗ, μετά Rust, μετά JS/artifact, μετά supply-chain.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 bash gates/hygiene.sh
@@ -13,4 +13,8 @@ npx --no-install eslint js rig gates
 bash gates/build-wasm.sh
 npm test
 node gates/smoke.mjs
+bash gates/audit.sh
+node gates/licenses.mjs
+node gates/sbom.mjs
+bash gates/history-scan.sh
 echo "ΟΛΕΣ ΟΙ ΠΥΛΕΣ ΠΡΑΣΙΝΕΣ"

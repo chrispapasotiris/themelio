@@ -7,3 +7,8 @@
   rig καταναλωτή με 4 άθικτους ελέγχους Intranet (17 tests), smoke στο artifact,
   eslint/lock-drift/hygiene πύλες, CI με node.
 - Ο2-fix: αφαίρεση νεκρού getrandom03 με απόδειξη μη-χρήσης (D11), baseline δηλωμένα.
+- Ο4α: πύλες supply-chain — cargo-audit (RustSec), άδειες, SBOM αναπαραγώγιμο, σάρωση ιστορικού. Ενσωματώθηκαν σε gates/all.sh και CI.
+- Ο4α-tripwire: η εξαίρεση RUSTSEC-2026-0620 φυλάγεται με έξι μηχανικούς ελέγχους αντί τριών (D17). Προστέθηκαν pin εκδόσεων, έλεγχος backend/target flags και RUSTC_BOOTSTRAP.
+- Ο4α-offline: η πύλη RustSec δουλεύει και χωρίς δίκτυο, με όριο παλαιότητας βάσης 7 ημερών και fail-closed σε κάθε άλλη αποτυχία (D19).
+- Ο4α-licenses: διορθώθηκε ο parser αδειών (παλιά σύμβαση slash, προτεραιότητα AND/OR, παρενθέσεις) και προστέθηκαν αυτοέλεγχοι (D20).
+- Ο4α-licenses: σωστό WITH στον parser αδειών, ρητή προσθήκη Unicode-3.0, νέοι αυτοέλεγχοι. Καταγράφηκε η υποχρέωση THIRD-PARTY notices για το Ο4b (D21/D22).
