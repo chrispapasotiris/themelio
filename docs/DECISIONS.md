@@ -15,3 +15,4 @@
   wasm-bindgen CLI =0.2.130, ίσιο με το crate — αλλιώς σπάει το generated JS.
 - D10: rig = προσομοίωση καταναλωτή. Τα 4 test αρχεία του Intranet άθικτα (cmp),
   shims ίδιας μορφής με το Ο3. RED πριν τα js/vendor/shims, GREEN μετά.
+- D11: Αφαίρεση getrandom03 (=0.3.4). Απόδειξη μη-χρήσης: cargo unused-deps lint + κανένα grep στο src. Αφαίρεση ΜΟΝΟ του υποδέντρου getrandom 0.3.4 / r-efi 5.3.0 / wasip2 / wit-bindgen (comm πριν/μετά). Baseline δηλωμένα. 14 Rust + 17 άθικτοι JS έλεγχοι πράσινοι μετά.
