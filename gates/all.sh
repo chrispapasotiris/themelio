@@ -18,5 +18,6 @@ bash gates/audit.sh
 node gates/licenses.mjs
 node gates/sbom.mjs
 node gates/notices.mjs
+bash gates/artifacts.sh
 bash gates/history-scan.sh
 echo "ΟΛΕΣ ΟΙ ΠΥΛΕΣ ΠΡΑΣΙΝΕΣ"
