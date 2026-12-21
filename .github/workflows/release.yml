@@ -28,8 +28,8 @@ jobs:
       - name: ML-DSA υπογραφη και επαληθευση πριν το ανεβασμα
         run: |
           VK=$(python3 -c 'import json;print(json.load(open("release-vk.json"))["vk"])')
-          cargo run --quiet --release -p themelio-core --bin pqtool -- sign "$PQ_SIGNING_KEY" dist/SHA256SUMS > dist/SHA256SUMS.mldsa
-          cargo run --quiet --release -p themelio-core --bin pqtool -- verify "$VK" dist/SHA256SUMS "$(cat dist/SHA256SUMS.mldsa)"
+          cargo run --quiet --release --locked -p themelio-core --bin pqtool -- sign "$PQ_SIGNING_KEY" dist/SHA256SUMS > dist/SHA256SUMS.mldsa
+          cargo run --quiet --release --locked -p themelio-core --bin pqtool -- verify "$VK" dist/SHA256SUMS "$(cat dist/SHA256SUMS.mldsa)"
         env:
           PQ_SIGNING_KEY: ${{ secrets.PQ_SIGNING_KEY }}
       - name: Release

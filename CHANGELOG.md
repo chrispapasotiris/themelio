@@ -19,3 +19,4 @@
 - Τελικό profile με μετρημένο A/B, γειτονική φύλαξη manifest στο build, ρητή επανεκδοση, νέο pin (D32/D33).
 - CI shakeout 1: ντετερμινιστικό lock-drift με LC_ALL=C και ονομαστική αναφορά απόκλισης, clippy --locked, πύλη artifacts στο CI, σωστή μέτρηση bytes στις ειδοποιήσεις (D34).
 - Release design: πακέτο από καρφιτσωμένα bytes χωρίς rebuild, επικύρωση μέσω workflow_call του ίδιου CI (D35).
+- --locked σε κάθε κλήση cargo που παράγει artifact (D36).
