@@ -18,3 +18,4 @@
 - D24-κλείσιμο: ενσωμάτωση πραγματικών κειμένων αδειών στο THIRD-PARTY.md, αποδιπλωμένα κατά sha256, με μηχανική φύλαξη της lock-only εξαίρεσης r-efi (D31).
 - Τελικό profile με μετρημένο A/B, γειτονική φύλαξη manifest στο build, ρητή επανεκδοση, νέο pin (D32/D33).
 - CI shakeout 1: ντετερμινιστικό lock-drift με LC_ALL=C και ονομαστική αναφορά απόκλισης, clippy --locked, πύλη artifacts στο CI, σωστή μέτρηση bytes στις ειδοποιήσεις (D34).
+- Release design: πακέτο από καρφιτσωμένα bytes χωρίς rebuild, επικύρωση μέσω workflow_call του ίδιου CI (D35).
