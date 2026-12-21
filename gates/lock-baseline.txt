@@ -54,11 +54,11 @@ polyval 0.6.2
 ppv-lite86 0.2.21
 proc-macro2 1.0.107
 quote 1.0.47
+r-efi 7.2.0
 rand 0.8.8
 rand_chacha 0.3.1
 rand_core 0.10.1
 rand_core 0.6.4
-r-efi 7.2.0
 rustc_version 0.4.1
 rustversion 1.0.23
 semver 1.0.28

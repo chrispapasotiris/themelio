@@ -66,4 +66,4 @@ const b = build();
 if (a !== b) { console.error('NOTICES: μη αναπαραγώγιμο'); process.exit(1); }
 writeFileSync('THIRD-PARTY.md', a);
 const uniq = (a.match(/^## Κείμενο /gm) || []).length;
-console.log('NOTICES: ' + uniq + ' μοναδικά κείμενα, ' + a.length + ' bytes, αναπαραγώγιμο');
+console.log('NOTICES: ' + uniq + ' μοναδικά κείμενα, ' + Buffer.byteLength(a, 'utf8') + ' bytes, αναπαραγώγιμο');

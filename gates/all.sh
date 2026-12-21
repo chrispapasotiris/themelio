@@ -5,7 +5,7 @@ cd "$(dirname "$0")/.."
 bash gates/hygiene.sh
 cargo fmt --all
 cargo fmt --all -- --check
-cargo clippy --workspace --all-targets -- -D warnings
+cargo clippy --workspace --all-targets --locked -- -D warnings
 cargo test --workspace --locked
 bash gates/lock-drift.sh
 for f in js/*.js rig/ui/core/*.js; do node --check "$f"; done
