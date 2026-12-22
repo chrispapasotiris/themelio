@@ -133,7 +133,7 @@ fn combine_v2(label: &[u8], parts: [&[u8]; 6]) -> Vec<u8> {
 }
 
 /// Κοινός v2 combiner. Σειρά: ss_m, ss_x, ct_x, pk_x, ek_m, ct_m.
-/// ek_m/pk_x = initiator, ct_m/ct_x = responder. Το v1 μένει αμετάβλητο.
+/// Slots ουδέτερα: ek_m/ct_x = παραλήπτης KEM, ct_m/pk_x = αποστολέας KEM. v1 αμετάβλητο.
 pub fn hybrid_key_v2(
     ss_m_b64: &str,
     ss_x_b64: &str,
