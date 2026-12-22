@@ -29,6 +29,7 @@ jobs:
       - run: node gates/notices.mjs
       - run: bash gates/artifacts.sh
       - run: bash gates/hazmat.sh
+      - run: bash gates/vector-seeds.sh
       - name: Αναπαραγωγιμότητα δυαδικου σε αλλο μηχανημα
         run: |
           cargo install wasm-bindgen-cli --version 0.2.130 --locked

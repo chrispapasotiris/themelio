@@ -21,4 +21,5 @@ node gates/notices.mjs
 bash gates/artifacts.sh
 bash gates/history-scan.sh
 bash gates/hazmat.sh
+bash gates/vector-seeds.sh
 echo "ΟΛΕΣ ΟΙ ΠΥΛΕΣ ΠΡΑΣΙΝΕΣ"
