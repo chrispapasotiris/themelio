@@ -5,3 +5,5 @@ pub mod pq;
 pub mod verify;
 #[cfg(feature = "wasm")]
 pub mod wasm;
+#[cfg(feature = "wasm")]
+pub mod wasm_v2;

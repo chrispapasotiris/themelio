@@ -8,6 +8,7 @@ export const pq_dsa_keygen: () => [number, number, number, number];
 export const pq_dsa_sign: (a: number, b: number, c: number, d: number) => [number, number, number, number];
 export const pq_dsa_verify: (a: number, b: number, c: number, d: number, e: number, f: number) => number;
 export const pq_hybrid_key: (a: number, b: number, c: number, d: number) => [number, number, number, number];
+export const pq_hybrid_key_v2: (a: number, b: number, c: number, d: number, e: number, f: number, g: number, h: number, i: number, j: number, k: number, l: number) => [number, number, number, number];
 export const pq_kem_decaps: (a: number, b: number, c: number, d: number) => [number, number, number, number];
 export const pq_kem_encaps: (a: number, b: number) => [number, number, number, number];
 export const pq_kem_keygen: () => [number, number, number, number];

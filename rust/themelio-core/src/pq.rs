@@ -114,3 +114,145 @@ mod tests {
         assert_ne!(a, hybrid_key(&b64e(&[2u8; 32]), &b64e(&[1u8; 32])).unwrap());
     }
 }
+
+/// Ετικέτα του κοινού v2. Κλειδωμένη με τον Δίαυλο — δεν αλλάζει.
+pub const HYBRID_V2_LABEL: &[u8] = b"HYBRID-X25519-MLKEM768-v2";
+
+/// SHA3-256 με u32 big-endian πρόθεμα μήκους σε ΚΑΘΕ μέρος, και στο label.
+/// Δεσμεύει και τα δύο ciphertexts και τα τρία δημόσια στοιχεία της χειραψίας.
+fn combine_v2(label: &[u8], parts: [&[u8]; 6]) -> Vec<u8> {
+    use sha3::{Digest, Sha3_256};
+    let mut h = Sha3_256::new();
+    h.update((label.len() as u32).to_be_bytes());
+    h.update(label);
+    for p in parts {
+        h.update((p.len() as u32).to_be_bytes());
+        h.update(p);
+    }
+    h.finalize().to_vec()
+}
+
+/// Κοινός v2 combiner. Σειρά: ss_m, ss_x, ct_x, pk_x, ek_m, ct_m.
+/// ek_m/pk_x = initiator, ct_m/ct_x = responder. Το v1 μένει αμετάβλητο.
+pub fn hybrid_key_v2(
+    ss_m_b64: &str,
+    ss_x_b64: &str,
+    ct_x_b64: &str,
+    pk_x_b64: &str,
+    ek_m_b64: &str,
+    ct_m_b64: &str,
+) -> Result<String, String> {
+    let p = [
+        b64d(ss_m_b64)?,
+        b64d(ss_x_b64)?,
+        b64d(ct_x_b64)?,
+        b64d(pk_x_b64)?,
+        b64d(ek_m_b64)?,
+        b64d(ct_m_b64)?,
+    ];
+    Ok(b64e(&combine_v2(
+        HYBRID_V2_LABEL,
+        [&p[0], &p[1], &p[2], &p[3], &p[4], &p[5]],
+    )))
+}
+
+#[cfg(test)]
+mod v2_tests {
+    use super::*;
+
+    fn hex(b: &[u8]) -> String {
+        b.iter().map(|x| format!("{x:02x}")).collect()
+    }
+    fn parts(fill: [u8; 6]) -> [Vec<u8>; 6] {
+        const LEN: [usize; 6] = [32, 32, 32, 32, 1184, 1088];
+        std::array::from_fn(|i| vec![fill[i]; LEN[i]])
+    }
+    fn call(p: &[Vec<u8>; 6]) -> String {
+        hybrid_key_v2(
+            &b64e(&p[0]),
+            &b64e(&p[1]),
+            &b64e(&p[2]),
+            &b64e(&p[3]),
+            &b64e(&p[4]),
+            &b64e(&p[5]),
+        )
+        .unwrap()
+    }
+    fn out(p: &[Vec<u8>; 6]) -> String {
+        hex(&b64d(&call(p)).unwrap())
+    }
+
+    /// Κλειδώνει το v1 για πάντα. Οποιαδήποτε αλλαγή του κόβει εδώ.
+    #[test]
+    fn v1_is_frozen() {
+        let k = hybrid_key(&b64e(&[1u8; 32]), &b64e(&[2u8; 32])).unwrap();
+        assert_eq!(
+            hex(&b64d(&k).unwrap()),
+            "f818afd37a6dc3bc92fb44731011277006db4efa6e9023cd7468c02335d22a4d"
+        );
+    }
+
+    /// Τα τέσσερα κοινά KAT, επαληθευμένα από ανεξάρτητη υλοποίηση.
+    #[test]
+    fn kat_vectors() {
+        assert_eq!(
+            out(&parts([0, 0, 0, 0, 0, 0])),
+            "e7960f19518d141032dbdcc98a7fc84948643d781c99e3dfffb0456bc754d3bf"
+        );
+        assert_eq!(
+            out(&parts([1, 2, 3, 4, 5, 6])),
+            "1fcb754e3cd4c0d3456912a372052e0cdece447a486151b75b9e67847b5fc4f1"
+        );
+        let mut s = parts([1, 2, 3, 4, 5, 6]);
+        s.swap(0, 1);
+        assert_eq!(
+            out(&s),
+            "33f897de3d6f59ab90f76fe74512bd71a32e928b94e8e726c77c74f4801cf1f7"
+        );
+        let mut m = parts([0, 0, 0, 0, 0, 0]);
+        m[5][0] = 1;
+        assert_eq!(
+            out(&m),
+            "418ad57b8029d5d139851575d451393757099de5de6a2949b6d0090eccfc13c1"
+        );
+    }
+
+    /// Και τα έξι πεδία δεσμεύονται — συμπεριλαμβανομένου του ct_m.
+    #[test]
+    fn every_field_binds() {
+        let base = parts([1, 2, 3, 4, 5, 6]);
+        let want = call(&base);
+        for (i, orig) in base.iter().enumerate() {
+            let mut m = base.clone();
+            m[i][0] = orig[0] ^ 0x80;
+            assert_ne!(call(&m), want, "πεδίο {i} δεν δεσμεύεται");
+        }
+    }
+
+    #[test]
+    fn label_binds() {
+        let p = parts([1, 2, 3, 4, 5, 6]);
+        let r: [&[u8]; 6] = [&p[0], &p[1], &p[2], &p[3], &p[4], &p[5]];
+        assert_ne!(
+            combine_v2(HYBRID_V2_LABEL, r),
+            combine_v2(b"HYBRID-X25519-MLKEM768-v3", r)
+        );
+    }
+
+    /// Ίδια συνένωση, διαφορετικός διαχωρισμός -> διαφορετικό κλειδί.
+    #[test]
+    fn length_prefix_removes_ambiguity() {
+        let a1 = vec![1u8; 16];
+        let a2 = vec![1u8; 48];
+        let b1 = vec![1u8; 48];
+        let b2 = vec![1u8; 16];
+        let e: Vec<u8> = Vec::new();
+        assert_eq!([a1.as_slice(), &a2].concat(), [b1.as_slice(), &b2].concat());
+        let pa: [&[u8]; 6] = [&a1, &a2, &e, &e, &e, &e];
+        let pb: [&[u8]; 6] = [&b1, &b2, &e, &e, &e, &e];
+        assert_ne!(
+            combine_v2(HYBRID_V2_LABEL, pa),
+            combine_v2(HYBRID_V2_LABEL, pb)
+        );
+    }
+}

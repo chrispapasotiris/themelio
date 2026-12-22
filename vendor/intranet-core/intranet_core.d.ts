@@ -15,6 +15,8 @@ export function pq_dsa_verify(vk: string, msg: Uint8Array | number[], sig: strin
 
 export function pq_hybrid_key(x: string, kem: string): string;
 
+export function pq_hybrid_key_v2(ss_m: string, ss_x: string, ct_x: string, pk_x: string, ek_m: string, ct_m: string): string;
+
 export function pq_kem_decaps(dk: string, ct: string): string;
 
 export function pq_kem_encaps(ek: string): string;
@@ -46,6 +48,7 @@ export interface InitOutput {
     readonly pq_dsa_sign: (a: number, b: number, c: number, d: number) => [number, number, number, number];
     readonly pq_dsa_verify: (a: number, b: number, c: number, d: number, e: number, f: number) => number;
     readonly pq_hybrid_key: (a: number, b: number, c: number, d: number) => [number, number, number, number];
+    readonly pq_hybrid_key_v2: (a: number, b: number, c: number, d: number, e: number, f: number, g: number, h: number, i: number, j: number, k: number, l: number) => [number, number, number, number];
     readonly pq_kem_decaps: (a: number, b: number, c: number, d: number) => [number, number, number, number];
     readonly pq_kem_encaps: (a: number, b: number) => [number, number, number, number];
     readonly pq_kem_keygen: () => [number, number, number, number];
