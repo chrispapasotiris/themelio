@@ -1,27 +1,67 @@
 # Θεμέλιο
 
-Κοινή βιβλιοθήκη-πλατφόρμα. Δεν γράφεται νέος κώδικας λογικής — εξάγεται ώριμος
-από το Intranet (commit 5d0ab704). Ίδιος Rust πυρήνας native και wasm.
+Κοινή βιβλιοθήκη για τοπικές εφαρμογές: κρυπτογράφηση αντιγράφων ασφαλείας,
+μετα-κβαντική κρυπτογραφία, συγχώνευση δεδομένων και αποθήκευση με αναιρέσιμες
+διαγραφές. Ίδιος πυρήνας Rust για native και WebAssembly.
 
-## Παγωμένη επιφάνεια v0.1.0
-Rust/wasm: seal/open, seal_key/open_key, sha256_hex, merge_json, private_ip, sync_token,
-pq_kem_*, pq_x_*, pq_hybrid_key, pq_dsa_*, pqtool CLI.
-JS (js/): model, store, memory-adapter, backup, crypto, wasm, updatedigest — verbatim.
-Καμία αλλαγή υπογραφής, ονόματος artifact, wire format.
+## Άδεια — διαβάστε πρώτα
 
-## Κατανάλωση (αφού δημιουργηθεί tag — όχι branch)
-Cargo: themelio-core = { git = "https://github.com/chrispapasotiris/themelio", tag = "v0.1.0" }
-npm: "themelio": "github:chrispapasotiris/themelio#v0.1.0"
+**PolyForm Noncommercial 1.0.0.** Επιτρέπεται μη εμπορική χρήση. **Δεν επιτρέπεται
+εμπορική χρήση.** Δείτε το `LICENSE`. Οι εξαρτήσεις τρίτων έχουν τις δικές τους
+άδειες· τα πλήρη κείμενα είναι στο `THIRD-PARTY.md`.
 
-## Ορισμός ολοκλήρωσης
-Το Intranet καταναλώνει Θεμέλιο και ΟΛΟΙ οι υπάρχοντες έλεγχοί του περνούν ΧΩΡΙΣ αλλαγή.
-Αν χρειαστεί αλλαγή ελέγχου, άλλαξε συμπεριφορά και έγινε λάθος.
+## Προέλευση
 
-## Πύλες
-bash gates/all.sh — υγιεινή πρώτη, fmt, fmt check, clippy -D warnings, cargo test --locked,
-lock-drift, node --check, eslint, build-wasm, 17 άθικτοι έλεγχοι Intranet, smoke στο artifact.
-Όχι push χωρίς ρητή εντολή.
+Ο κώδικας δεν γράφτηκε από την αρχή. Εξήχθη αμετάβλητος από ώριμο κώδικα της
+εφαρμογής Intranet, ώστε η δοκιμασμένη συμπεριφορά να μεταφερθεί μαζί του. Οι
+έλεγχοι του Intranet περνούν πάνω στα εξαγόμενα αντικείμενα χωρίς καμία αλλαγή.
 
-## Κατάσταση
-Ο1: πυρήνας Rust. Ο2: wasm artifact + JS + rig καταναλωτή (RED→GREEN αποδείχθηκε).
-Ο3: κατανάλωση στο πραγματικό Intranet. Ο4: cargo-audit, άδειες, SBOM, release με pqtool.
+## Τι παρέχει
+
+- **Αντίγραφα ασφαλείας**: AES-256-GCM με Argon2id (v2)· ανάγνωση και παλαιότερων v1.
+- **Μετα-κβαντικά**: ML-KEM-768, ML-DSA-65, υβριδικό X25519+ML-KEM.
+- **Συγχώνευση**: το νεότερο κερδίζει, οι διαγραφές είναι tombstones.
+- **Αποθήκευση**: ατομικές αντικαταστάσεις με snapshot πριν, αναιρέσιμες διαγραφές.
+- **Έλεγχοι δικτύου**: μόνο τοπικοί peers, απόρριψη link-local και cloud metadata.
+
+## Κατανάλωση — μόνο με tag
+
+Cargo:
+
+    themelio-core = { git = "https://github.com/chrispapasotiris/themelio", tag = "v0.1.1" }
+
+npm:
+
+    "themelio": "github:chrispapasotiris/themelio#v0.1.1"
+
+Το όνομα του wasm artifact είναι `intranet_core` και παραμένει παγωμένο για
+συμβατότητα με υπάρχοντες καταναλωτές.
+
+## Επαλήθευση αυτού που κατεβάζετε
+
+Κάθε έκδοση συνοδεύεται από `SHA256SUMS`, υπογραφή `SHA256SUMS.mldsa` (ML-DSA-65),
+το δημόσιο κλειδί `release-vk.json` και το `ARTIFACTS.sha256`.
+
+    sha256sum -c SHA256SUMS
+    tar -xzf themelio-v0.1.1.tar.gz && cd <εξαγόμενος φάκελος>
+    sha256sum -c ARTIFACTS.sha256
+    node --test rig/tests/*.test.mjs
+
+Η υπογραφή επαληθεύεται με το `pqtool` του αποθετηρίου και το `release-vk.json`.
+Η επαλήθευση γίνεται πριν από κάθε ανέβασμα έκδοσης.
+
+## Τι εγγυάται και τι όχι
+
+Εγγυάται: παγωμένη επιφάνεια API, καρφιτσωμένες εκδόσεις εξαρτήσεων και toolchain,
+αναπαραγώγιμο SBOM και κατάλογος ειδοποιήσεων, πύλες που κόβουν σε απόκλιση.
+
+Δεν εγγυάται: η αναπαραγωγιμότητα του δυαδικού μεταξύ διαφορετικών μηχανημάτων
+δεν έχει επαληθευτεί. Υπάρχει μία δηλωμένη εξαίρεση ασφαλείας (RUSTSEC-2026-0620,
+curve25519-dalek) με έξι μηχανικά ελεγχόμενες συνθήκες που την ακυρώνουν — δείτε
+`docs/DECISIONS.md`. Αυτή τη στιγμή υπάρχει ένας καταναλωτής.
+
+## Τεκμηρίωση
+
+- `docs/DECISIONS.md` — αποφάσεις και αιτιολογήσεις
+- `docs/PROCESS.md` — κανόνες εργασίας και πύλες
+- `CHANGELOG.md` — αλλαγές ανά έκδοση
