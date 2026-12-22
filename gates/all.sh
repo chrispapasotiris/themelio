@@ -20,4 +20,5 @@ node gates/sbom.mjs
 node gates/notices.mjs
 bash gates/artifacts.sh
 bash gates/history-scan.sh
+bash gates/hazmat.sh
 echo "ΟΛΕΣ ΟΙ ΠΥΛΕΣ ΠΡΑΣΙΝΕΣ"
