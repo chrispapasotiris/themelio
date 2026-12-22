@@ -20,3 +20,4 @@
 - CI shakeout 1: ντετερμινιστικό lock-drift με LC_ALL=C και ονομαστική αναφορά απόκλισης, clippy --locked, πύλη artifacts στο CI, σωστή μέτρηση bytes στις ειδοποιήσεις (D34).
 - Release design: πακέτο από καρφιτσωμένα bytes χωρίς rebuild, επικύρωση μέσω workflow_call του ίδιου CI (D35).
 - --locked σε κάθε κλήση cargo που παράγει artifact (D36).
+- v0.1.1: το πακέτο περιλαμβάνει το rig/ και επαληθεύεται (16/16 manifest + 17 έλεγχοι) πριν υπογραφεί (D37).

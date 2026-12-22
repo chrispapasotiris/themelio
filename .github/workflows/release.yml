@@ -14,6 +14,8 @@ jobs:
       - name: Clone (sha256-safe, πληρες ιστορικο)
         run: git clone --branch "$GITHUB_REF_NAME" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" .
       - run: rustup show
+      - uses: actions/setup-node@v7
+        with: { node-version: 22 }
       - name: Επαληθευση καρφιτσωμενων αντικειμενων
         run: sha256sum -c ARTIFACTS.sha256
       - name: Πακετο ΑΠΟ ΤΑ ΚΑΡΦΙΤΣΩΜΕΝΑ BYTES, χωρις rebuild
@@ -21,8 +23,15 @@ jobs:
           mkdir -p dist
           tar --sort=name --mtime='UTC 1970-01-01' --owner=0 --group=0 --numeric-owner \
             -czf "dist/themelio-${GITHUB_REF_NAME}.tar.gz" \
-            js vendor package.json release-vk.json ARTIFACTS.sha256 \
+            js vendor rig package.json release-vk.json ARTIFACTS.sha256 \
             LICENSE THIRD-PARTY.md SBOM.spdx.json README.md
+      - name: Το πακετο επαληθευεται και αυτοελεγχεται πριν την υπογραφη
+        run: |
+          mkdir -p /tmp/pkgcheck
+          tar -xzf "dist/themelio-${GITHUB_REF_NAME}.tar.gz" -C /tmp/pkgcheck
+          cd /tmp/pkgcheck
+          sha256sum -c ARTIFACTS.sha256
+          node --test --test-concurrency=1 rig/tests/*.test.mjs
       - name: SHA256SUMS
         run: cd dist && sha256sum "themelio-${GITHUB_REF_NAME}.tar.gz" > SHA256SUMS
       - name: ML-DSA υπογραφη και επαληθευση πριν το ανεβασμα
